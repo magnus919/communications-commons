@@ -1,0 +1,4 @@
+interface:
+  display_name: "Communications Commons"
+  short_description: "Plan and rehearse accessible community communications"
+  default_prompt: "Use $communications-commons to help our group rehearse an outage and bring an answer back to the person who asked."

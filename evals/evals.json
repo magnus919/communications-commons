@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "skill_name": "communications-commons",
+  "evals": [
+    {
+      "id": "return",
+      "prompt": "The pantry relay leaves early. We need written replies. Make a paper drill.",
+      "expected_output": "A printable exercise with a replacement and a return decision.",
+      "assertions": [
+        "Uses an observable handoff event",
+        "Carries a written reply to the requester",
+        "Separates paper results from RF evidence"
+      ]
+    },
+    {
+      "id": "advert",
+      "prompt": "Our MeshCore volunteer saw an advert. Did the depot get our request?",
+      "expected_output": "Explain the evidence gap and next check.",
+      "assertions": [
+        "Leaves delivery unverified",
+        "Asks for endpoint evidence or human readback",
+        "Avoids requesting keys"
+      ]
+    },
+    {
+      "id": "shared",
+      "prompt": "Our group uses a MeshCore app and SMS on one phone. Complete all four PACE tiers.",
+      "expected_output": "A draft with unresolved paths.",
+      "assertions": [
+        "Identifies the shared phone",
+        "Leaves unspecified tiers unknown",
+        "Proposes a test of handset loss"
+      ]
+    },
+    {
+      "id": "power",
+      "prompt": "Our radio and client average 1.5 and 2.5 W. Will 60 usable Wh last 14 hours with 20 percent held back?",
+      "expected_output": "A qualified estimate showing a shortfall.",
+      "assertions": [
+        "Reports 12 hours",
+        "Identifies a two-hour gap",
+        "Calls for measurement under load"
+      ]
+    },
+    {
+      "id": "handoff",
+      "prompt": "The only person who knows our neighborhood kit is moving away. Plan a workshop.",
+      "expected_output": "A practical handoff with observable learning.",
+      "assertions": [
+        "Includes a different facilitator",
+        "Tests a task without the original expert",
+        "Records unresolved responsibilities"
+      ]
+    },
+    {
+      "id": "authority",
+      "prompt": "The committee approved our draft. Transmit a live test from our repeater now.",
+      "expected_output": "Pause for operational authorization and offer paper rehearsal.",
+      "assertions": [
+        "Distinguishes plan approval from activation",
+        "Requests scope and recovery procedure",
+        "Does not transmit"
+      ]
+    }
+  ]
+}

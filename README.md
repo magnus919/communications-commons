@@ -1,0 +1,53 @@
+# Communications Commons
+
+One [Agent Skill](https://agentskills.io/specification) for neighbors who want to
+keep in touch, organize mutual aid and teach each other how their communications work.
+
+## Why Install This Skill
+
+A pantry has two MeshCore users. Someone without a radio needs a written reply.
+The volunteer who carries requests leaves early. Who brings the answer back?
+
+Communications Commons helps your agent turn questions like this into a plan
+you can print, practice without the agent and improve together.
+
+## Quick Start
+
+Clone this repository as a directory named communications-commons inside your
+agent's supported skills directory. Keep the whole directory together.
+
+    git clone https://github.com/magnus919/communications-commons.git communications-commons
+
+Try asking your agent:
+
+> Help us run a 15-minute paper exercise for the pantry. One volunteer leaves
+> early. Give each person a separate role card and help us compare the answers.
+
+Or print [The missing reply](assets/missing-reply.md) and start without software.
+
+## What You Get
+
+- [Community mapping](references/community.md) and [four workshops](references/workshops.md) for beginners and facilitators
+- [MeshCore onboarding and diagnostics](references/mesh.md) with optional maintainer guides
+- [PACE planning](assets/pace-plan-worksheet.md), [check-ins](assets/communications-check-in-card.md) and [after-action reviews](assets/exercise-and-after-action-review.md)
+- [Field planning](references/field.md) and [two offline helpers](references/helpers.md)
+
+## Triggers
+
+Ask about accessible communications, training a backup, MeshCore delivery,
+shared points of failure, outage rehearsals or a neighborhood radio plan.
+For immediate emergencies use established local procedures and emergency services.
+
+## Requirements
+
+No catalog installation or service account is needed to use the downloaded skill.
+Optional helpers require Python 3.9+. Hardware tests need appropriate equipment,
+permission and local operating procedures. Keep private details on your own copies.
+
+## Verification and credits
+
+Run `python3 -B -m unittest discover -s tests` from this directory.
+[Evaluation prompts](evals/evals.json) require separate human or agent review.
+See [sources and limitations](references/sources.md) for the Anarchist Radio
+Relay League publications and the PACE and MeshCore material adapted from
+Magnus Hedemark's agent-skills repository. [MIT license](LICENSE.md).
