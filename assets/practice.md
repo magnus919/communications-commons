@@ -8,3 +8,6 @@ Decision (accepted / changed / declined / pending) ____
 Reply returned via ____  Originator understood ____
 Remaining action ____  Owner ____  Due ____
 What failed first? ____  Change ____  Replay result ____
+
+Learning record · Role ____  Date ____  Preferred format ____
+Demonstration ____  Missing evidence ____  Retry date ____  Reviewer role ____
