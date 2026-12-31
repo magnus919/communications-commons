@@ -5,7 +5,7 @@ description: >-
   MeshCore users, map accessible two-way communications, plan PACE fallbacks,
   troubleshoot delivery, rehearse outages and transfer stewardship. Use when
   someone needs a community communications plan, workshop, check-in card,
-  field exercise or after-action review. Excludes PR messaging, live dispatch,
+  field exercise, loan program, message desk, privacy review or after-action review. Excludes PR messaging, live dispatch,
   generic network administration and unrelated firmware development.
 license: MIT
 ---
@@ -36,6 +36,8 @@ deliverable below, open only its matching material and follow links as needed.
 | Build Primary, Alternate, Contingency and Emergency paths | [Plan design](references/plan-design.md) | [PACE worksheet](assets/pace-plan-worksheet.md) |
 | Agree when to switch or check in | [Coordination](references/coordination-and-operation.md) | [Check-in card](assets/communications-check-in-card.md) |
 | Diagnose a failed fallback | [Troubleshooting](references/troubleshooting.md) | [Decision log](assets/troubleshooting-decision-log.md) |
+| Simulate a failure | [Facilitator events](references/scenarios.md) | [Participant cards](assets/scenarios.md) |
+| Pilot with a group | [Participation choices](assets/agreement.md) | [Pilot record](assets/pilot.md) |
 | Rehearse or review | [Exercise method](references/exercise-and-improvement.md) | [Paper drill](assets/missing-reply.md) or [review](assets/exercise-and-after-action-review.md) |
 | Check shared dependencies or estimate runtime | [Local helpers](references/helpers.md) | Run python3 scripts/audit.py assets/example.json or python3 scripts/runtime.py --help from skill root |
 | Verify origins or update advice | [Source guide](references/sources.md) | Dated evidence and limits |
