@@ -30,7 +30,7 @@ Or print [The missing reply](assets/missing-reply.md) and start without software
 - [Community mapping](references/community.md) and [four workshops](references/workshops.md) for beginners and facilitators
 - [MeshCore onboarding and diagnostics](references/mesh.md) with optional maintainer guides
 - [PACE planning](assets/pace-plan-worksheet.md), [check-ins](assets/communications-check-in-card.md) and [after-action reviews](assets/exercise-and-after-action-review.md)
-- [Field planning](references/field.md) and [two offline helpers](references/helpers.md)
+- [Field planning](references/field.md) and [offline helpers](references/helpers.md)
 
 ## Triggers
 
@@ -65,3 +65,14 @@ before sharing any feedback.
 or instructor. Start with [radio basics](references/radio-school.md), compare
 [network options](references/compare.md) and [power budgets](references/power.md),
 or practice a shift at the [message desk](references/desk.md).
+
+## Pilot and failure drills
+
+Use the [anonymous pilot form](assets/pilot.md) with a consenting group.
+Generate a self-contained, printable packet from the checkout with Python 3.9+
+and a fresh output filename.
+
+    python3 scripts/pilot_packet.py > ../pilot.html
+
+Print single-sided and keep facilitator pages private. For shorter drills use
+[scenario cards](assets/scenarios.md) with separate [facilitator events](references/scenarios.md).

@@ -22,3 +22,12 @@ peak loads as if simultaneous or treat an estimate as a service guarantee.
 When asked about a target duration, state the surplus or shortfall in hours.
 For a 14-hour target the example falls short by two hours. Ask for a measured
 trial under the actual load before depending on it.
+
+## Print a pilot
+
+    python3 scripts/pilot_packet.py > pilot.html
+
+Use a new destination outside the checkout if you want to keep generated files
+separate. The command writes self-contained HTML to standard output. Print
+single-sided on Letter paper. Confirm one role per page in preview. Keep the
+facilitator pages separate. See [pilot instructions](../assets/pilot.md).

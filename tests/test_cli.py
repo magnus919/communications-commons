@@ -32,3 +32,17 @@ class CommandLine(unittest.TestCase):
         self.assertEqual(self.run_case("runtime", *args, "20")["estimated_hours"], 12)
         for bad in ("100", "nan", "invalid"):
             self.run_case("runtime", *args, bad, code=2)
+
+    def test_offline_packet(self):
+        html = subprocess.check_output(
+            [sys.executable, "-B", "scripts/pilot_packet.py"], cwd=ROOT, text=True)
+        pages = html.split("<section>")[1:]
+        self.assertEqual(len(pages), 10)
+        self.assertNotIn("https:", html)
+        for index in (1, 5):
+            for offset, name in enumerate(("Maple", "Relay", "Replacement", "Distribution table")):
+                page = pages[index + offset]
+                self.assertIn("<h1>" + name + "</h1>", page)
+                self.assertNotIn("hold back", page)
+        self.assertIn("6 empty crates", pages[1])
+        self.assertIn("8 empty crates", pages[5])

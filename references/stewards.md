@@ -29,8 +29,8 @@ Audit a missed shift as a capacity problem before assigning more work.
 **Two failures at once.** A loaner fails inspection and the caretaker leaves.
 The desk marks the kit unavailable. The alternate records symptoms without
 attempting repair and asks the budget group about an approved repair quote.
-If the repair fund is empty, mark it unfunded and offer the agreed written
-route. A new volunteer uses the [loan sheet](../assets/loan.md) to demonstrate
+If the repair fund is empty, mark it unfunded and offer the agreed staffed paper desk with written
+replies. A new volunteer uses the [loan sheet](../assets/loan.md) to demonstrate
 a return and referral. If nobody can authorize repair, leave it pending.
 
 These are governance proposals informed by [community practice](ledger.md).

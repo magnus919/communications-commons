@@ -23,3 +23,5 @@ Round 2 requester record ____  Table before / after restoring the slip ____
 Could the second facilitator lead unaided? ____  Retest result ____
 Remaining gap ____  Willing owner or unassigned ____  Next review ____
 Permission for anonymous summary ____  Local disposal agreement ____
+
+For separate large-print role pages use the [offline generator](../references/helpers.md).
