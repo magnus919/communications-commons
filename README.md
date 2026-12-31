@@ -3,6 +3,33 @@
 One [Agent Skill](https://agentskills.io/specification) for neighbors who want to
 keep in touch, organize mutual aid and teach each other how their communications work.
 
+[![Download Communications Commons ZIP](https://img.shields.io/badge/Download_skill-ZIP-087F67?style=for-the-badge&logo=github)](https://github.com/magnus919/communications-commons/releases/latest/download/communications-commons.zip)
+
+## Install in ChatGPT
+
+1. **[Download communications-commons.zip](https://github.com/magnus919/communications-commons/releases/latest/download/communications-commons.zip)** and keep it zipped. If your browser unpacks it automatically, use **Save Link As**.
+2. In the ChatGPT sidebar, open **Plugins → Skills**.
+3. Select **Add → Upload from your computer** and choose the ZIP. Wait for the scan and review any prompts.
+4. Check **Skills → Installed**, then start a chat and try the [example below](#quick-start).
+
+Missing **Skills** or **Upload**? [OpenAI documents access](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) for eligible Business, Enterprise, Healthcare and Edu accounts. Your workspace administrator can restrict uploads. You can also [print the exercise](assets/missing-reply.md) without ChatGPT.
+
+## Other platforms
+
+**[Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)** — Keep the ZIP intact. Open **Plugins → Add → Upload plugin**. On the older layout use **Customize → Skills → + → Create skill → Upload a skill**. Check that Skills and code execution are enabled.
+
+**Coding assistants** — Extract the ZIP once. Copy the whole `communications-commons` folder into one project directory below. Create the parent directories if needed. Start a new session in that project.
+
+| Platform | Where the file should end up, relative to your project |
+|---|---|
+| [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/communications-commons/SKILL.md` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/communications-commons/SKILL.md` |
+| [GitHub Copilot and VS Code](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) | `.github/skills/communications-commons/SKILL.md` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.gemini/skills/communications-commons/SKILL.md` |
+| [Cursor](https://cursor.com/docs/context/skills) | `.cursor/skills/communications-commons/SKILL.md` |
+
+**Updates** — Use the same button for the latest version. Replace your previous copy and avoid nested folders. For older versions, choose **communications-commons.zip** under [Releases](https://github.com/magnus919/communications-commons/releases). GitHub’s **Source code** archives contain the development repository.
+
 ## Why Install This Skill
 
 A pantry has two MeshCore users. Someone without a radio needs a written reply.
@@ -12,11 +39,6 @@ Communications Commons helps your agent turn questions like this into a plan
 you can print, practice without the agent and improve together.
 
 ## Quick Start
-
-Clone this repository as a directory named communications-commons inside your
-agent's supported skills directory. Keep the whole directory together.
-
-    git clone https://github.com/magnus919/communications-commons.git communications-commons
 
 Try asking your agent:
 
