@@ -43,3 +43,6 @@ Do not close an action because a document was edited. Close it when the stated v
 ## Change Governance
 
 For each plan revision, record what changed, why, supporting evidence, affected pairs and tiers, approver, effective date, distribution or acknowledgment needs, and next review. Recheck dependencies whenever equipment, providers, staffing, sites, procedures, or participants change.
+
+End every paper exercise report with an explicit statement that no radio coverage,
+equipment readiness or real delivery was demonstrated.

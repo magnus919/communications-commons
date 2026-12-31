@@ -25,6 +25,8 @@ Cut apart the roles. Give each person only their own instructions. Put away the 
 
 A table receipt proves arrival at the table. A counteroffer still needs a decision. Compare the quantities, place, deadline and acceptance on both ends. Count an explicit refusal accurately returned as successful communication. Record any unresolved work separately.
 
-**Replay** · Change one thing selected by the participants. Swap facilitators and change the quantities. Record the first point of disagreement before and after. If the group cannot include Maple, redesign the entry or return path with Maple.
+**Replay** · Use the [observer sheet](observer.md) for the second round. Allow three minutes for comparison and five for replay. · Change one thing selected by the participants. Swap facilitators and change the quantities. Record the first point of disagreement before and after. If the group cannot include Maple, redesign the entry or return path with Maple.
 
 **Afterward** · Give the agent fictional role labels and redacted observations only. Ask for the earliest unsupported assumption, the evidence for it, one change and a retest. Reject any claim of demonstrated radio coverage from this exercise.
+
+**Evidence limit** · Paper practice demonstrates no radio coverage or equipment readiness.
