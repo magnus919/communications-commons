@@ -24,6 +24,12 @@ deliverable below, open only its matching material and follow links as needed.
 | Organize a group or include someone left out | [Community](references/community.md) | [Access and stewardship map](assets/community.md) |
 | Protect a roster or handle withdrawal | [Information stewardship](references/privacy.md) | [Participation agreement](assets/agreement.md) |
 | Practice a complete handoff | [Worked pantry plan](references/pantry.md) | [Observer sheet](assets/observer.md) |
+| Rotate volunteers or lend equipment | [Stewardship](references/stewards.md) | [Loan and rotation sheet](assets/loan.md) |
+| Choose a curriculum | [Five learning paths](references/paths.md) | Role-specific teach-back and retry |
+| Learn radio or choose a service | [Radio school](references/radio-school.md) or [service choice](references/services.md) | Path diagram or jurisdiction checklist |
+| Compare networks and offline alternatives | [Options](references/compare.md) | Two-way comparison under failure |
+| Budget batteries and charging | [Power](references/power.md) | [Energy worksheet](assets/energy.md) |
+| Run check-ins or reconcile requests | [Message desk](references/desk.md) | [Desk sheet](assets/desk.md) |
 | Teach beginners or train a replacement | [Workshops](references/workshops.md) | [Practice card](assets/practice.md) |
 | Compare radios, power and infrastructure | [Field planning](references/field.md) | [Site worksheet](assets/site.md) |
 | Join MeshCore or investigate a missing reply | [MeshCore field guide](references/mesh.md) | Evidence for each direction and next check |

@@ -44,3 +44,7 @@ and live timings remain unknown. Facilitator checks the gap before the next dril
 Drop step 4 on replay. Table can establish only an offer. Maple may record a local decision. If the table says
 accepted, trace the first unsupported transition. Rehearse a receipt field before
 changing equipment. See [evidence boundaries](ledger.md).
+
+Without phones start with a consenting paper carrier and a different agreed
+backup. Both may depend on the same route. If the departing volunteer is also
+the only substitute, mark that fallback unstaffed.

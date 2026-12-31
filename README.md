@@ -58,3 +58,10 @@ Start with a [participation agreement](assets/agreement.md). Give the facilitato
 the [worked example](references/pantry.md), print the [role slips](assets/missing-reply.md)
 and use an [observer sheet](assets/observer.md) per round. Review [privacy](references/privacy.md)
 before sharing any feedback.
+
+## Learn by role
+
+[Choose a path](references/paths.md) for a member, operator, steward, coordinator
+or instructor. Start with [radio basics](references/radio-school.md), compare
+[network options](references/compare.md) and [power budgets](references/power.md),
+or practice a shift at the [message desk](references/desk.md).

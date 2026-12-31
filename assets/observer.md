@@ -22,3 +22,6 @@ Record dependency missed ____  First unsupported claim ____  Correction ____
 Replay with a new facilitator. Change six to eight, four to five and two to
 three. Hold back the decision slip. Check whether the table leaves it pending.
 Restore the slip, compare again and name one change for next time ____
+
+For corrections use the [desk sheet](desk.md) at each end. Compare latest
+revision, quantity, actual release and who received cancellation confirmation.
