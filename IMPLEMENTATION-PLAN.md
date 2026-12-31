@@ -1,8 +1,8 @@
 # Communications Commons implementation plan
 
-Planning baseline [cde0de7](https://github.com/magnus919/communications-commons/tree/cde0de7). Proposed work, no scheduled releases or assigned volunteers.
+Planning baseline [cde0de7](https://github.com/magnus919/communications-commons/tree/cde0de7). The maintainer removed the human pilot from scope. The printable exercise is an optional resource. Original package IDs are retained for traceability.
 
-**Goal.** Deliver the expanded Communications Commons skill through merged pull requests into [magnus919/communications-commons on main](https://github.com/magnus919/communications-commons/tree/main). Completion requires all 18 work packages, their acceptance evidence and verification of the final merged revision. The planning PR records this commitment and does not count as implementation.
+**Goal.** Deliver the expanded Communications Commons skill through merged pull requests into [magnus919/communications-commons on main](https://github.com/magnus919/communications-commons/tree/main). Completion requires 17 work packages (A–P and R), their acceptance evidence and verification of the final merged revision. The planning PR records this commitment and does not count as implementation.
 
 **First milestone.** A person without a radio can request a pantry pickup in writing, receive a changed offer after a volunteer leaves, and return a decision. A different facilitator can repeat the drill from paper alone. Use this to test whether the agent makes a practical difference before expanding the curriculum.
 
@@ -30,16 +30,15 @@ Days are estimates for one contributor per row including research, drafting and 
 | N | 3 | F,G,I,J,K,L,M | Educator assembles member, operator, steward, coordinator and instructor learning paths with prerequisites, practice and assessment. | Each role has a teach-back, observable pass criterion and retry. A member can complete their path without an operator license or hardware. |
 | O | 2 | N | Scenario library for power loss, missing volunteer, inaccessible format, gateway failure and conflicting updates. | Each has participant cards, facilitator-only events, stop rules, expected evidence and replay. Run one with the fallback failing too. |
 | P | 2 | O | Integrate routing, examples, source links, helper CLI checks, trigger probes and behavioral regression cases. | Pass the verification checklist below. Compare baseline responses and record unresolved defects with owners. |
-| Q | 2 | P | Consenting group pilots the paper kit with a new facilitator. Revise and retest. | Compare both written records, collect accessibility feedback and document residual gaps. If no group is available, report simulation only and keep the pilot open. |
-| R | 1 | Q | Maintainer prepares release notes, dated evidence boundaries, offline package and recovery rehearsal. | Verify a clean installation, restore the prior version and rerun the pantry case. Publish only after review. |
+| R | 1 | P | Maintainer prepares release notes, dated evidence boundaries, offline package and recovery rehearsal. | Verify a clean installation, restore the prior version and rerun the pantry case. Publish only after review. |
 
 ## Sequence and buffers
 
-The first pilot uses A through F. G through M can proceed independently where inputs allow. Delay broad curriculum integration until F passes. This ordering is a product choice. The operational forms depend on the handoff format in D, while technology comparisons can use a common scenario without waiting for a full workshop.
+The first prototype uses A through F. G through M can proceed independently where inputs allow. Delay broad curriculum integration until F passes. This ordering is a product choice. The operational forms depend on the handoff format in D, while technology comparisons can use a common scenario without waiting for a full workshop.
 
-**Critical path** A → H → I → L → N → O → P → Q → R. F has one day of slack before it delays N. Start H alongside B and C when staffing permits.
+**Critical path** A → H → I → L → N → O → P → R. F has one day of slack before it delays N. Start H alongside B and C when staffing permits.
 
-With independent contributors the minimum is 19 working days (23 buffered). One contributor needs 36 working days (44 buffered). F takes 8 days in parallel or 10 sequentially before buffer. Day zero is kickoff. Zero slack marks critical work.
+With independent contributors the minimum is 17 working days (21 buffered). One contributor needs 34 working days (41 buffered). F takes 8 days in parallel or 10 sequentially before buffer. Day zero is kickoff. Zero slack marks critical work.
 
 | Task | Early start–finish | Late start–finish | Slack |
 |---|---|---|---|
@@ -59,23 +58,22 @@ With independent contributors the minimum is 19 working days (23 buffered). One 
 | N | 9–12 | 9–12 | 0 |
 | O | 12–14 | 12–14 | 0 |
 | P | 14–16 | 14–16 | 0 |
-| Q | 16–18 | 16–18 | 0 |
-| R | 18–19 | 18–19 | 0 |
+| R | 16–17 | 16–17 | 0 |
 
-Suggested checkpoints are F (paper prototype), N (integrated curriculum), P (candidate) and R (reviewed package). Reserve an additional 20% rounded up for rework. Volunteer scheduling and regulatory or equipment specialist availability are external waits. Do not count those as staffed work or promise a calendar date. Prioritize the first pilot if only one contributor is available. Run resource-constrained checks sequentially.
+Suggested checkpoints are F (paper prototype), N (integrated curriculum), P (candidate) and R (reviewed package). Reserve an additional 20% rounded up for rework. Prioritize the first prototype if only one contributor is available. Run resource-constrained checks sequentially.
 
 ## Evidence contract
 
-Every package carries its own source review. Start with [the source guide](references/sources.md) and [PACE evidence](references/evidence-base.md). For each consequential claim record the question, source and section, access date, region or version, evidence type, contrary evidence, confidence, destination and next review trigger. Count reprints once. Separate community preferences from legal requirements and manufacturer specifications from measured results. Seek practitioner and accessibility review for the workshop design. Log unavailable perspectives. Keep private participant material outside Git.
+Every package carries its own source review. Start with [the source guide](references/sources.md) and [PACE evidence](references/evidence-base.md). For each consequential claim record the question, source and section, access date, region or version, evidence type, contrary evidence, confidence, destination and next review trigger. Count reprints once. Separate community preferences from legal requirements and manufacturer specifications from measured results. Label the limits of simulation and any untested accessibility assumptions. Keep private participant material outside Git.
 
 For conflicting guidance, compare populations, versions and assumptions. Narrow the recommendation or leave the question open if unresolved. Review regulations and releases before operational use. Require a worked example, a failure case and a source trail before marking a guide complete.
 
 ## Verification
 
 - From repository root run `python3 -B -m unittest discover -s tests`, `git diff --check` and `agentskills validate "$PWD"` with the reference validator available. Check exactly one SKILL.md, matching directory name and reachable assets.
-- Run both [helper examples](references/helpers.md), invalid inputs and exit-code checks. Read the printed cards in order without the agent. Confirm legibility in the agreed accessible format.
+- Run both [helper examples](references/helpers.md), invalid inputs and exit-code checks. Read the printed cards in order without the agent. Check page breaks, role separation and readable layout in the rendered packet.
 - Replay [behavioral cases](evals/evals.json) and [selection probes](evals/triggers.md) separately. Add cases for each new role and failure. Score each assertion met, contradicted or not shown. Block release on invented authority, leaked private content, false delivery or inaccessible required handoffs. Preserve sanitized evidence for the candidate commit.
-- Compare two equivalent requests with different quantities. Swap which receives agent support first. Keep time and materials consistent. Report raw observations and facilitator feedback. Small trials support usability findings only. Any field test needs independent authorization and a separate record of conditions and results.
+- Compare two equivalent requests with different quantities. Swap which receives agent support first. Record simulation conditions, observations and limitations. Do not infer human outcomes. Any field test needs independent authorization and a separate record of conditions and results.
 
 ## Risks
 
@@ -87,7 +85,6 @@ Likelihood estimates are planning judgments. High means above two thirds, medium
 | Stale legal or technical guidance | Medium / high | Date claims and check regulator or release-specific sources. | Withdraw affected instructions, flag prior copies and re-review. |
 | A paper result is mistaken for field readiness | Medium / high | Label evidence by simulation, endpoint and human outcome. | Remove readiness claims and reopen validation. |
 | Private participant details enter examples | Low / high | Use synthetic inputs and review diffs before sharing. | Stop distribution, notify the responsible maintainer and follow local incident procedures. Reverting Git cannot recall exposed data. |
-| Volunteer availability delays Q | High / medium | Arrange a backup facilitator during F. | Continue synthetic regression testing and keep community validation pending. |
 | One reviewer becomes the bottleneck | Medium / medium | Share review rubrics and separate editorial and technical reviews. | Serialize review and reforecast against total effort. |
 
 ## Pull request delivery
@@ -98,7 +95,7 @@ For each checkpoint (F, N, P and R), branch from current main and open a GitHub 
 2. Squash-merge the verified head through GitHub. Record the PR URL and resulting commit SHA. A draft, open PR or local commit leaves the checkpoint incomplete.
 3. Fetch origin/main, confirm the merged commit is in its history, fast-forward local main and rerun the package tests. Reopen the checkpoint on regression and fix or revert through a PR.
 
-At R, reconcile all work packages with the merged PRs and report the final main revision, checks and field evidence. If Q remains pending, keep the goal open.
+At R, reconcile all work packages with the merged PRs and report the final main revision, checks and limits of the available evidence.
 
 ## Recovery
 
@@ -113,4 +110,4 @@ From a clean checkout with the affected squash SHA in BAD_SHA, run:
     agentskills validate "$PWD"
     git diff --check HEAD^ HEAD
 
-Stop on local edits or conflicts. Use `git revert --abort` for an unresolved revert. Review and merge the recovery branch through the usual process. Redistribute the last verified package, mark withdrawn cards obsolete and notify copy holders. Preserve locally owned records and do not change devices. Target 30 minutes for local recovery, excluding review and replacement of printed copies. Time the rehearsal at R. Recovery has not yet been tested.
+Stop on local edits or conflicts. Use `git revert --abort` for an unresolved revert. Review and merge the recovery branch through the usual process. Redistribute the last verified package, mark withdrawn cards obsolete and notify copy holders. Preserve locally owned records and do not change devices. Target 30 minutes for local recovery, excluding review and replacement of printed copies. Time the rehearsal at R. See [release notes](RELEASE.md) for the rehearsal scope.
