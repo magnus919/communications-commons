@@ -30,3 +30,24 @@ Example: a pantry accepts written pickup requests through a volunteer. The volun
 can deliver requests but leaves before replies arrive. Try a scheduled handoff with
 a consenting replacement. Ask the requester to explain the final agreement and test
 again with the original volunteer absent.
+
+## Convene a first meeting
+
+Bring the [participation agreement](../assets/agreement.md) and blank paper.
+Invite people who receive help to choose the first exchange. Ask separately
+how they want decisions made. For a small trial, invite one proposal at a time,
+hear objections in writing or speech, and revise until the affected people
+explicitly agree. Silence leaves the affected path open. Do not vote away a
+person's refusal to share information. Give the recorder and meeting chair
+different roles. Read back decisions in each agreed language.
+
+Try a zero-equipment route first. A neighbor writes a request and gives it
+to a consenting visitor at an agreed time. An interpreter chosen by the neighbor
+checks the translation by expressing the request back in the original language.
+Carry the response through the same check in reverse. If the visitor must leave,
+ask permission before involving the substitute. Without it, hold the note locally
+and use the agreed check-back. Test withdrawal by having the neighbor decline
+the substitute. A successful test stops that handoff without losing the open task.
+
+For a worked example see [the pantry](pantry.md). For private information use
+[stewardship](privacy.md). Evidence and limits are in the [ledger](ledger.md).

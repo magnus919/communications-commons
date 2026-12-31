@@ -35,3 +35,6 @@ A new facilitator leads while the original organizer observes silently.
 Record where a private explanation was needed. Improve that instruction, assign
 a willing reviewer and repeat with a different request. Keep the skill useful
 without requiring any participant to become a technical specialist.
+
+At handoff list each unresolved responsibility with a consenting owner or
+UNASSIGNED and a review date. Repeat the task without the original expert present.

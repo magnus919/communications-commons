@@ -18,3 +18,7 @@ if each fails. A shared label merits review, not automatic rejection.
 12 estimated hours. Count losses once at the same measurement boundary.
 Use [field planning](field.md) for duty cycles. Don't add mutually exclusive
 peak loads as if simultaneous or treat an estimate as a service guarantee.
+
+When asked about a target duration, state the surplus or shortfall in hours.
+For a 14-hour target the example falls short by two hours. Ask for a measured
+trial under the actual load before depending on it.

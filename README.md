@@ -51,3 +51,10 @@ Run `python3 -B -m unittest discover -s tests` from this directory.
 See [sources and limitations](references/sources.md) for the Anarchist Radio
 Relay League publications and the PACE and MeshCore material adapted from
 Magnus Hedemark's agent-skills repository. [MIT license](LICENSE.md).
+
+## First rehearsal
+
+Start with a [participation agreement](assets/agreement.md). Give the facilitator
+the [worked example](references/pantry.md), print the [role slips](assets/missing-reply.md)
+and use an [observer sheet](assets/observer.md) per round. Review [privacy](references/privacy.md)
+before sharing any feedback.
