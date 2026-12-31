@@ -36,7 +36,7 @@ a refusal and confirmed zero released. No actual crossing was tested.
 
 The offline packet was generated with Python and rendered locally with WeasyPrint.
 Text extraction verified 10 pages in role order. Inspected the review page
-visually. Physical printing, participant access and Q remain unverified.
+visually. Physical printing and participant access were not tested. The subsequent scope change removed the human pilot requirement.
 
 **Retest d38038c.** Independent reviewer explicitly offered a staffed paper
 desk, held the damaged loaner and marked repair unfunded. MMM for steward.

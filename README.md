@@ -66,7 +66,7 @@ or instructor. Start with [radio basics](references/radio-school.md), compare
 [network options](references/compare.md) and [power budgets](references/power.md),
 or practice a shift at the [message desk](references/desk.md).
 
-## Pilot and failure drills
+## Optional paper exercises
 
 Use the [anonymous pilot form](assets/pilot.md) with a consenting group.
 Generate a self-contained, printable packet from the checkout with Python 3.9+
@@ -76,3 +76,5 @@ and a fresh output filename.
 
 Print single-sided and keep facilitator pages private. For shorter drills use
 [scenario cards](assets/scenarios.md) with separate [facilitator events](references/scenarios.md).
+
+See [release notes and verification](RELEASE.md) for coverage and limitations.
