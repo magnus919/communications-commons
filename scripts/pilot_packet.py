@@ -23,7 +23,7 @@ section:first-child{break-before:auto}
 header,footer{font-size:13pt;font-weight:bold;color:#145456}
 header{border-top:5pt solid;padding-top:10pt}
 h1{font-size:26pt;line-height:1.12}
-div{padding-bottom:26pt;border-bottom:1pt solid;margin:10pt 0}
+div{padding-bottom:21pt;border-bottom:1pt solid;margin:7pt 0}
 footer{margin-top:18pt}
 </style><body>""")
     page("Facilitator only", "The missing reply", [
@@ -31,7 +31,7 @@ footer{margin-top:18pt}
         "Offer accessible formats, breaks and private withdrawal. Agree who may carry each message and what can be recorded. Confirm consent before each round. No personal details. Stop if anyone objects.",
         "Allow two minutes to agree on note delivery, five to play, three to compare and five to replay. Allow more time for access and feedback. Remove the relay when the table gets the request.",
         "Compare the two written accounts before discussing them. Choose one change together. For round two hold back the decision slip after Maple writes it. Compare, then restore it and compare again.",
-        "A local decision can exist while the table still has no answer. An offer alone proves no agreement. Record refusals accurately. No paper result proves radio coverage or actual pickup."])
+        "Seal the anonymous review page until both rounds finish. Put the first facilitator aside for the replay. Use extra paper if needed."])
     for number, total, first in ((1, 6, 4), (2, 8, 5)):
         kind = "Round " + str(number)
         page(kind, "Maple", [
@@ -49,12 +49,12 @@ footer{margin-top:18pt}
         page(kind, "Distribution table", [
             f"Read back the request in writing. You can collect {first} crates at the east entrance at 3:45 pm and the remaining {total-first} tomorrow. Ask whether that works.",
             "A decision needs to reach you. Return a written confirmation if it does. Keep your own record before comparing."],
-            ["Request ID and terms", "My offer", "Decision actually received", "Confirmation sent", "Still open"])
+            ["Request ID and terms", "My offer", "Decision before return", "Decision after return", "Confirmation sent", "Still open"])
     page("Facilitators only", "Anonymous review", [
         "Keep original notes local. Ask permission before sharing a summary. Record only fictional outcomes. If permission is withheld, do not share.",
-        "Check each end for quantity, place, timing, actual decision and unresolved work. Confirm disposal arrangements."],
+        "Compare quantity, time and place. A local decision proves no receipt. Credit an accurate refusal. No radio or pickup result follows."],
         ["Version, date, consent and roles", "Round 1 records and first mismatch", "Access feedback and change applied",
-         "Round 2 records before and after return", "Independent replay and retest outcome", "Remaining gap, owner and review date",
+         "Round 2 before return", "Round 2 after return", "Independent replay and retest outcome", "Remaining gap, owner and review date",
          "Summary permission and disposal"])
     print("</body></html>")
 
