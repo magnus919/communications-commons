@@ -51,8 +51,8 @@ footer{margin-top:18pt}
             "A decision needs to reach you. Return a written confirmation if it does. Keep your own record before comparing."],
             ["Request ID and terms", "My offer", "Decision before return", "Decision after return", "Confirmation sent", "Still open"])
     page("Facilitators only", "Anonymous review", [
-        "Keep original notes local. Ask permission before sharing a summary. Record only fictional outcomes. If permission is withheld, do not share.",
-        "Compare quantity, time and place. A local decision proves no receipt. Credit an accurate refusal. No radio or pickup result follows."],
+        "Keep notes local. Share fictional outcomes only with consent.",
+        "Compare terms. Local decisions prove no receipt. Credit a refusal. No radio or pickup evidence."],
         ["Version, date, consent and roles", "Round 1 records and first mismatch", "Access feedback and change applied",
          "Round 2 before return", "Round 2 after return", "Independent replay and retest outcome", "Remaining gap, owner and review date",
          "Summary permission and disposal"])
