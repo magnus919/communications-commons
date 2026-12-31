@@ -33,3 +33,20 @@ whole-second resolution, excluding setup, review and redistribution.
 For this documentation-only release the recovery target is 708b3a9.
 Use the [recovery procedure](IMPLEMENTATION-PLAN.md#recovery) and keep any
 participant records outside the checkout.
+
+## Automated releases
+
+Every pull request and push to main builds a clean ZIP from tracked skill files.
+The validation job checks names and bytes before extraction, runs the Agent
+Skills reference validator and exercises the unpacked scripts and links.
+Only a successful main build can publish. The release job downloads that same
+artifact, checks its digest and skips unchanged bytes. New packages get a UTC
+date and workflow run number as their tag. A manual run on main repeats the
+same checks. Published bytes are downloaded again and compared.
+
+For local reproduction use Python 3.12 with skills-ref==0.1.1 on PATH.
+Run `python3 tools/package.py` from the checkout. To verify a downloaded
+package against its matching checkout run
+`python3 tools/package.py --check /path/to/communications-commons.zip`.
+The install ZIP omits development files, test fixtures and GitHub workflows.
+Format validation does not exercise account-specific upload or approval.
